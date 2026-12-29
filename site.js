@@ -15,7 +15,14 @@ function toggleMenu(open) {
   nav.classList.toggle("open", open);
   change(menu, open ? "X" : "Menu");
 }
-document.documentElement.classList.add("js");
+const styled =
+  getComputedStyle(document.documentElement)
+    .getPropertyValue("--satr-controls")
+    .trim() === "ready";
+if (styled) {
+  menu.hidden = false;
+  document.documentElement.classList.add("js");
+}
 menu.onclick = (event) => {
   toggleMenu(!nav.classList.contains("open"));
   if (nav.classList.contains("open") && event.detail === 0)
@@ -163,4 +170,4 @@ function initPlayer() {
   update();
   timeline();
 }
-if (get(".player")) initPlayer();
+if (styled && get(".player")) initPlayer();
