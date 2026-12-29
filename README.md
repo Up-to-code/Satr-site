@@ -9,3 +9,5 @@ Free on-device Arabic and English dictation. This repository hosts the public si
 ![Dictation](media/dark-home.png)
 ![Word correction](media/dark-correction.png)
 ![Insights](media/light-analytics.png)
+
+Based on [Handy](https://github.com/cjpais/Handy) under the [MIT license](LICENSE).

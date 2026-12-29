@@ -1,2 +1,61 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>حساب سطر · Satr Cloud</title><link rel="stylesheet" href="/style.css"><link rel="icon" href="/media/satr.svg"></head><body>
-<header><a href="/">سَطْر</a><a href="/en/">Satr</a></header><main><section><h1>Satr Cloud</h1><p>الإملاء المحلي مجاني بلا حساب. التسجيل في الخدمة السحابية لا يبدأ اشتراكًا. عند الإطلاق، يمكنك تجربة الخدمة مجانًا لمدة ١٤ يومًا، ثم الاشتراك مقابل ١٠ دولارات أمريكية شهريًا.</p><p lang="en" dir="ltr">Local dictation is free. Signing in does not start a subscription. At launch, Satr Cloud will offer a 14-day free trial, then US$10 per month.</p><a class="btn" href="https://accounts.satr.qentrah.com/sign-in?redirect_url=https%3A%2F%2Fsatr.qentrah.com%2Faccount%2F">تسجيل الدخول · Sign in</a> <a href="https://accounts.satr.qentrah.com/user">إدارة الحساب · Manage account</a></section></main></body></html>
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>حساب سطر · Satr Cloud</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="icon" href="/media/satr.svg" />
+  </head>
+  <body>
+    <header><a href="/">سَطْر</a><a href="/en/">Satr</a></header>
+    <main>
+      <section>
+        <h1>Satr Cloud</h1>
+        <p>
+          الإملاء المحلي مجاني بلا حساب. التسجيل في الخدمة السحابية لا يبدأ
+          اشتراكًا. عند الإطلاق، يمكنك تجربة الخدمة مجانًا لمدة ١٤ يومًا، ثم
+          الاشتراك مقابل ١٠ دولارات أمريكية شهريًا.
+        </p>
+        <p lang="en" dir="ltr">
+          Local dictation is free. Signing in does not start a subscription. At
+          launch, Satr Cloud will offer a 14-day free trial, then US$10 per
+          month.
+        </p>
+        <a
+          id="sign-in"
+          class="btn"
+          href="https://accounts.satr.qentrah.com/sign-in?redirect_url=https%3A%2F%2Fsatr.qentrah.com%2Faccount%2F"
+          >تسجيل الدخول · Sign in</a
+        >
+        <a href="https://accounts.satr.qentrah.com/user"
+          >إدارة الحساب · Manage account</a
+        >
+        <p id="message" role="status"></p>
+        <div hidden id="pilot">
+          <label
+            >ملف صوتي · Mono 16 kHz WAV, up to 60 seconds
+            <input id="clip" type="file" accept="audio/wav"
+          /></label>
+          <p>
+            عند اختيار التفريغ، نرفع الملف المحدد إلى Cloudflare لمعالجته.
+            Choosing Transcribe sends this file to Cloudflare Workers AI.
+          </p>
+          <button class="btn" id="send">تفريغ الملف · Transcribe</button
+          ><output dir="auto" id="result"></output>
+        </div>
+        <button class="btn" hidden id="checkout">
+          اختبار الدفع · Test checkout
+        </button>
+        <script
+          defer
+          data-clerk-publishable-key="pk_live_Y2xlcmsuc2F0ci5xZW50cmFoLmNvbSQ"
+          src="https://clerk.satr.qentrah.com/npm/@clerk/clerk-js@5/dist/clerk.browser.js"
+          crossorigin="anonymous"
+        ></script>
+        <script defer src="account.js"></script>
+      </section>
+    </main>
+  </body>
+</html>
