@@ -28,16 +28,37 @@
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/media/satr.svg" />
     <link rel="stylesheet" href="/style.css" />
+    <script defer src="/site.js"></script>
   </head>
   <body>
-    <header>
-      <strong
-        ><img src="/media/satr.svg" width="43" height="43" alt="" />Satr</strong
+    <header id="top">
+      <a class="brand" href="/en/"
+        ><img src="/media/satr.svg" width="40" height="40" alt="" />Satr</a
       >
-      <nav>
-        <a href="#download">Downloads</a><a href="/account/">Account</a
-        ><a lang="ar" href="/">العربية</a>
+      <nav id="links" aria-label="Main navigation">
+        <a href="#guide">How it works</a><a href="#download">Downloads</a
+        ><a href="/en/privacy/">Privacy</a
+        ><a href="/account/"
+          ><svg class="ico" aria-hidden="true">
+            <use href="/media/icons.svg#CircleUserRound" /></svg
+          >Account</a
+        >
       </nav>
+      <a class="locale" lang="ar" href="/"
+        ><svg class="ico" aria-hidden="true">
+          <use href="/media/icons.svg#Globe" /></svg
+        >العربية</a
+      >
+      <button
+        class="menu"
+        aria-controls="links"
+        aria-expanded="false"
+        aria-label="Menu"
+      >
+        <svg class="ico" aria-hidden="true">
+          <use href="/media/icons.svg#Menu" />
+        </svg>
+      </button>
     </header>
     <main>
       <section class="hero">
@@ -47,37 +68,85 @@
             Speak in your dialect and write in any app. Download a model once,
             then dictate in Arabic or English for free on your computer.
           </p>
-          <a class="btn" href="#download">Get Satr for free ↓</a>
+          <a class="btn" href="#download"
+            >Get Satr for free<svg class="ico" aria-hidden="true">
+              <use href="/media/icons.svg#Download" /></svg
+          ></a>
         </div>
-        <video
-          aria-label="Thursday’s meeting"
-          controls
-          playsinline
-          preload="metadata"
-          poster="/media/keys.jpg"
-          src="/media/satr-launch.mp4"
-        >
-          <track
-            kind="captions"
-            srclang="ar"
-            label="العربية"
-            src="/media/ar.vtt"
-          />
-          <track
-            kind="subtitles"
-            srclang="en"
-            label="English"
-            src="/media/en.vtt"
-            default
-          />
-        </video>
+        <div class="cinema">
+          <div class="player" dir="ltr">
+            <video
+              aria-label="Thursday’s meeting"
+              controls
+              playsinline
+              preload="metadata"
+              poster="/media/keys.jpg"
+              src="/media/satr-launch.mp4"
+            >
+              <track
+                kind="captions"
+                srclang="ar"
+                label="العربية"
+                src="/media/ar.vtt"
+              />
+              <track
+                kind="subtitles"
+                srclang="en"
+                label="English"
+                src="/media/en.vtt"
+                default
+              />
+            </video>
+            <div class="controls" hidden>
+              <button class="toggle" aria-label="Play" title="Play">
+                <svg class="ico" aria-hidden="true">
+                  <use href="/media/icons.svg#Play" />
+                </svg></button
+              ><time>0:00</time>
+              <input
+                type="range"
+                min="0"
+                max="20"
+                step=".1"
+                value="0"
+                aria-label="Seek"
+              /><time class="length">0:20</time>
+              <button class="mute" aria-label="Mute" title="Mute">
+                <svg class="ico" aria-hidden="true">
+                  <use href="/media/icons.svg#Volume2" />
+                </svg></button
+              ><button class="cc" aria-label="Captions" title="Captions">
+                <svg class="ico" aria-hidden="true">
+                  <use href="/media/icons.svg#Captions" />
+                </svg></button
+              ><button
+                class="full"
+                aria-label="Full screen"
+                title="Full screen"
+              >
+                <svg class="ico" aria-hidden="true">
+                  <use href="/media/icons.svg#Maximize" />
+                </svg>
+              </button>
+            </div>
+            <button
+              class="start"
+              aria-label="Play Satr film"
+              title="Play Satr film"
+            >
+              <svg class="ico" aria-hidden="true">
+                <use href="/media/icons.svg#Play" />
+              </svg>
+            </button>
+          </div>
+        </div>
       </section>
-      <section class="guide">
+      <section class="guide" id="guide">
         <h2>From your voice to the cursor</h2>
         <p>
-          Place the cursor in a message or note. Hold
-          <kbd dir="ltr">⌥ Space</kbd> while speaking, then release to insert
-          the text.
+          Place the cursor in a message or note. Press
+          <kbd dir="ltr">⌥ Space</kbd> to start, speak, then press again to
+          insert your words. In hold mode, release the shortcut to finish.
         </p>
         <img src="/media/dark-home.png" alt="Dictation history" />
       </section>
@@ -108,25 +177,62 @@
           Local dictation is free without an account. These preview builds are
           not notarized by Apple. macOS may block them.
         </p>
-        <!--MAC-->
-        <a
-          class="btn"
-          dir="ltr"
-          href="https://github.com/Up-to-code/Satr-site/releases/download/v0.10.3-preview.4/Satr-Apple-Silicon.zip"
-          >Mac · Apple Silicon ↓</a
-        ><a
-          class="btn"
-          dir="ltr"
-          href="https://github.com/Up-to-code/Satr-site/releases/download/v0.10.3-preview.4/Satr-Intel.zip"
-          >Mac · Intel ↓</a
+        <div class="platforms">
+          <a
+            href="https://github.com/Up-to-code/Satr-site/releases/download/v0.10.3-preview.4/Satr-Apple-Silicon.zip"
+            ><svg class="ico" aria-hidden="true">
+              <use href="/media/icons.svg#apple" /></svg
+            ><span
+              ><b dir="ltr">macOS</b
+              ><small
+                ><svg class="ico" aria-hidden="true">
+                  <use href="/media/icons.svg#Cpu" /></svg
+                >Apple Silicon</small
+              ></span
+            ><svg class="ico" aria-hidden="true">
+              <use href="/media/icons.svg#Download" /></svg></a
+          ><a
+            href="https://github.com/Up-to-code/Satr-site/releases/download/v0.10.3-preview.4/Satr-Intel.zip"
+            ><svg class="ico" aria-hidden="true">
+              <use href="/media/icons.svg#apple" /></svg
+            ><span
+              ><b dir="ltr">macOS</b
+              ><small
+                ><svg class="ico" aria-hidden="true">
+                  <use href="/media/icons.svg#intel" /></svg
+                >Intel</small
+              ></span
+            ><svg class="ico" aria-hidden="true">
+              <use href="/media/icons.svg#Download" /></svg
+          ></a>
+          <div>
+            <svg class="ico" aria-hidden="true">
+              <use href="/media/icons.svg#windows" /></svg
+            ><span><b dir="ltr">Windows</b><small>In development</small></span>
+          </div>
+          <div>
+            <svg class="ico" aria-hidden="true">
+              <use href="/media/icons.svg#linux" /></svg
+            ><span><b dir="ltr">Linux</b><small>In development</small></span>
+          </div>
+        </div>
+        <small
+          >Open the Apple menu → About This Mac. Choose Apple Silicon for an
+          M-series chip or Intel for an Intel processor.</small
         >
-        <!--END-->
-        <small>Windows and Linux builds are pending.</small>
       </section>
     </main>
     <footer>
-      Satr · Qentrah
-      <a href="https://github.com/cjpais/Handy">Based on Handy</a>
+      <span>Satr · Qentrah</span
+      ><a href="/en/privacy/"
+        ><svg class="ico" aria-hidden="true">
+          <use href="/media/icons.svg#ShieldCheck" /></svg
+        >Privacy policy</a
+      ><a href="https://github.com/cjpais/Handy">Based on Handy</a
+      ><a href="#top" aria-label="Back to top"
+        ><svg class="ico" aria-hidden="true">
+          <use href="/media/icons.svg#ArrowUp" /></svg
+      ></a>
     </footer>
   </body>
 </html>
