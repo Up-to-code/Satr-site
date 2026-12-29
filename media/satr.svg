@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512">
+  <title>سطر</title>
+  <rect x="28" y="28" width="456" height="456" rx="112" fill="#8b1633"/>
+  <!-- A single sin with a long descending terminal and a woven baseline. -->
+  <path fill="none" stroke="#fff4dc" stroke-width="37" stroke-linecap="round" stroke-linejoin="round"
+    d="M403 195v45a39 39 0 0 1-78 0v-82m0 82a39 39 0 0 1-78 0V122m0 118a39 39 0 0 1-78 0v-42m0 42v32q0 94-77 94"/>
+  <path fill="#f7b485" d="M228 351h42l17 17-17 17h-64q13-15 22-34Zm107 0h48l17 17-17 17h-48l-17-17Z"/>
+  <path fill="#fff4dc" fill-rule="evenodd" d="m302 339 29 29-29 29-29-29Zm0 17-12 12 12 12 12-12Z"/>
+</svg>

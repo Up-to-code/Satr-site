@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://satr.qentrah.com/sitemap.xml
