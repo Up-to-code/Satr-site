@@ -5,18 +5,18 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="robots" content="noindex" />
     <title>حساب سطر · Satr Cloud</title>
-    <link rel="stylesheet" href="/style.css?v=5cb9eea986ee" />
+    <link rel="stylesheet" href="/style.css?v=08f181672a2a" />
     <link rel="icon" href="/media/satr.svg" />
   </head>
   <body>
     <header><a href="/">سَطْر</a><a href="/en/">Satr</a></header>
     <main>
       <section>
-        <h1>Satr Cloud</h1>
+        <h1>سطر السحابي</h1>
         <p>
-          الإملاء المحلي مجاني بلا حساب. التسجيل في الخدمة السحابية لا يبدأ
-          اشتراكًا. عند الإطلاق، يمكنك تجربة الخدمة مجانًا لمدة ١٤ يومًا، ثم
-          الاشتراك مقابل ١٠ دولارات أمريكية شهريًا.
+          الإملاء على جهازك مجاني ولا يحتاج إلى حساب. تسجيل الدخول هنا لا يُلزمك
+          بأي اشتراك. عند إطلاق الخدمة السحابية، يمكنك تجربتها مجانًا لمدة ١٤
+          يومًا، ثم الاشتراك مقابل ١٠ دولارات أمريكية شهريًا.
         </p>
         <p lang="en" dir="ltr">
           Local dictation is free. Signing in does not start a subscription. At
@@ -35,12 +35,20 @@
         <p id="message" role="status"></p>
         <div hidden id="pilot">
           <label
-            >ملف صوتي · Mono 16 kHz WAV, up to 60 seconds
+            >اختر ملف <bdi>WAV</bdi> أحادي القناة بتردد ١٦ كيلوهرتز لا تتجاوز
+            مدته دقيقة واحدة.<br /><span lang="en" dir="ltr"
+              >Mono 16 kHz WAV, up to 60 seconds</span
+            >
             <input id="clip" type="file" accept="audio/wav"
           /></label>
           <p>
-            عند اختيار التفريغ، نرفع الملف المحدد إلى Cloudflare لمعالجته.
-            Choosing Transcribe sends this file to Cloudflare Workers AI.
+            عندما تضغط على «تفريغ الملف»، نرسل التسجيل الذي اخترته إلى
+            <bdi>Cloudflare Workers AI</bdi> لتحويله إلى نص.<br /><span
+              lang="en"
+              dir="ltr"
+              >Choosing Transcribe sends this file to Cloudflare Workers
+              AI.</span
+            >
           </p>
           <button class="btn" id="send">تفريغ الملف · Transcribe</button
           ><output dir="auto" id="result"></output>
@@ -54,7 +62,7 @@
           src="https://clerk.satr.qentrah.com/npm/@clerk/clerk-js@5/dist/clerk.browser.js"
           crossorigin="anonymous"
         ></script>
-        <script defer src="account.js"></script>
+        <script defer src="/account/account.js?v=8633f36e7221"></script>
       </section>
     </main>
     <footer>

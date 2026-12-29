@@ -651,3 +651,12 @@ main:has(.hero) {
     inset-inline-end: -6%;
   }
 }
+/* Keep each Arabic phrase together in the narrower desktop text column. */
+html[lang="ar"] .hero h1 {
+  font-size: min(4.45vw, 63px);
+}
+@media (max-width: 780px) {
+  html[lang="ar"] .hero h1 {
+    font-size: min(10.5vw, 54px);
+  }
+}

@@ -23,7 +23,7 @@ async function run(button, action) {
     byId("message").textContent = "";
   } catch {
     byId("message").textContent =
-      "تعذّر إتمام الطلب، حاول مجددًا. · Request failed. Please try again.";
+      "تعذّر إتمام طلبك. حاول مرة أخرى. · Request failed. Please try again.";
   } finally {
     button.disabled = false;
   }
@@ -47,7 +47,7 @@ async function init() {
     const file = byId("clip").files[0];
     if (!file || file.size > 1920044) {
       byId("message").textContent =
-        "اختر ملفًا قصيرًا · Choose a WAV under 60 seconds.";
+        "اختر ملف WAV لا تتجاوز مدته دقيقة واحدة · Choose a WAV under 60 seconds.";
       return;
     }
     run(byId("send"), async () => {
@@ -58,5 +58,5 @@ async function init() {
 init().catch(
   () =>
     (byId("message").textContent =
-      "الحساب غير متاح مؤقتًا · Account temporarily unavailable."),
+      "تعذّر فتح الحساب الآن. حاول بعد قليل. · Account temporarily unavailable."),
 );
